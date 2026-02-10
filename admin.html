@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="protectAdmin()">
+
+<div class="overlay">
+<nav class="navbar">
+  <a href="index.html">Home</a>
+  <a onclick="logout()">Logout</a>
+</nav>
+
+<section class="contact">
+  <h2>Add Poem</h2>
+  <textarea id="newPoem"></textarea>
+  <button onclick="addPoem()">Save</button>
+</section>
+</div>
+
+<script type="module" src="auth.js"></script>
+<script type="module" src="firestore.js"></script>
+</body>
+</html>
